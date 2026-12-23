@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <title>A: Globe trail</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@900&family=Roboto:wght@400;500;700;900&family=Roboto+Condensed:wght@700;900&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-dir="a">
+  <nav id="switch" aria-label="Directions"><a href="index.html">All directions</a><a href="a.html" aria-current="page">A Globe trail</a><a href="b.html">B News timeline</a><a href="c.html">C Swipe home</a></nav>
+  <div id="app">
+    <nav id="tabs" aria-label="Inshorts sections"><span>My Feed</span><span class="on" aria-current="page">Daily Ritual</span><span>Finance</span><span>Insights</span><span>Timelines</span></nav>
+    <div id="map" aria-hidden="true"></div>
+    <main id="ui"></main>
+    <nav id="bar" aria-label="News path"><button data-act="nearby" id="b1"></button><button data-act="home" id="b2"></button><button data-act="travel" id="b3"></button></nav>
+  </div>
+  <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+  <script src="data/world.js"></script>
+  <script src="data/data.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/a.js"></script>
+</body>
+</html>

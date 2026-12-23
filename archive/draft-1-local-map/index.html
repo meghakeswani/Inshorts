@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>News that affects my area: concept map</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="map-wrap" aria-label="News map">
+      <div id="map"></div>
+      <p id="map-error" hidden>The map could not load. You can still read the stories in the list.</p>
+      <div class="places" id="places" role="group" aria-label="Saved places"></div>
+    </section>
+
+    <section class="panel" aria-label="Stories">
+      <header>
+        <h1 id="heading"></h1>
+        <p id="subheading"></p>
+      </header>
+      <div class="impacts" id="impacts" role="group" aria-label="Filter by impact"></div>
+      <div class="content" id="content"></div>
+      <div class="time">
+        <label for="time">Time <output id="time-label" for="time">Now</output></label>
+        <input id="time" type="range" min="-24" max="0" step="1" value="0">
+      </div>
+      <p class="note">Student concept with made-up stories. Not affiliated with Inshorts.</p>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="roads.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="900" viewBox="0 0 1180 900" font-family="Helvetica, Arial, sans-serif">
+<rect width="1180" height="900" fill="#fff"/>
+<text x="40" y="40" font-size="18" font-weight="bold" fill="#222" text-anchor="start">1. Today's stop</text>
+<text x="40" y="60" font-size="12" font-weight="normal" fill="#666" text-anchor="start">Choose a story at each distance</text>
+<rect x="40" y="78" width="300" height="620" rx="26" fill="#fff" stroke="#222" stroke-width="1.5" />
+<rect x="48" y="86" width="284" height="32" rx="16" fill="#e4e4e4" stroke="#bbb" stroke-width="1.5" />
+<text x="62" y="106" font-size="11" font-weight="normal" fill="#777" text-anchor="start">My Feed</text>
+<rect x="120" y="92" width="78" height="20" rx="10" fill="#fff" stroke="#444" stroke-width="1.5" />
+<text x="159" y="106" font-size="11" font-weight="bold" fill="#222" text-anchor="middle">Daily Ritual</text>
+<text x="208" y="106" font-size="11" font-weight="normal" fill="#777" text-anchor="start">Finance</text>
+<text x="262" y="106" font-size="11" font-weight="normal" fill="#777" text-anchor="start">Insights</text>
+<rect x="48" y="122" width="284" height="330" rx="0" fill="#efefef" stroke="#bbb" stroke-width="1.5" />
+<rect x="60" y="132" width="46" height="5" rx="2" fill="#444" stroke="none" stroke-width="1.5" />
+<rect x="113" y="132" width="46" height="5" rx="2" fill="#bbb" stroke="none" stroke-width="1.5" />
+<rect x="166" y="132" width="46" height="5" rx="2" fill="#bbb" stroke="none" stroke-width="1.5" />
+<rect x="219" y="132" width="46" height="5" rx="2" fill="#bbb" stroke="none" stroke-width="1.5" />
+<rect x="272" y="132" width="46" height="5" rx="2" fill="#bbb" stroke="none" stroke-width="1.5" />
+<text x="60" y="164" font-size="22" font-weight="bold" fill="#222" text-anchor="start">The world</text>
+<text x="60" y="182" font-size="12" font-weight="normal" fill="#666" text-anchor="start">Stop 1 of 5</text>
+<circle cx="190" cy="322" r="108" fill="#fafafa" stroke="#999" stroke-width="1.5"/>
+<path d="M112 330 Q170 230 254 350" fill="none" stroke="#222" stroke-width="2.5" stroke-dasharray="6 5"/>
+<circle cx="112" cy="330" r="10" fill="#222" stroke="#444" stroke-width="1.5"/>
+<circle cx="254" cy="350" r="9" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<text x="254" y="374" font-size="11" font-weight="bold" fill="#222" text-anchor="middle">Home</text>
+<text x="112" y="356" font-size="11" font-weight="bold" fill="#222" text-anchor="middle">Story</text>
+<rect x="60" y="466" width="226" height="168" rx="12" fill="#fff" stroke="#444" stroke-width="1.5" />
+<rect x="298" y="466" width="34" height="168" rx="12" fill="#fff" stroke="#999" stroke-width="1.5" />
+<rect x="72" y="478" width="84" height="20" rx="10" fill="#ddd" stroke="none" stroke-width="1.5" />
+<text x="114" y="492" font-size="11" font-weight="bold" fill="#222" text-anchor="middle">High impact</text>
+<text x="168" y="492" font-size="11" font-weight="normal" fill="#666" text-anchor="start">Technology</text>
+<rect x="72" y="512" width="190" height="6" rx="2" fill="#c9c9c9"/>
+<rect x="72" y="527" width="170" height="6" rx="2" fill="#c9c9c9"/>
+<rect x="72" y="542" width="120" height="6" rx="2" fill="#c9c9c9"/>
+<text x="72" y="574" font-size="11" font-weight="normal" fill="#666" text-anchor="start">San Francisco, 13,960 km away</text>
+<rect x="72" y="588" width="200" height="34" rx="6" fill="#555" stroke="none" stroke-width="1.5" />
+<text x="172" y="610" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">Read</text>
+<circle cx="178" cy="652" r="4" fill="#444" stroke="none" stroke-width="1.5"/>
+<circle cx="192" cy="652" r="4" fill="#ccc" stroke="none" stroke-width="1.5"/>
+<circle cx="206" cy="652" r="4" fill="#ccc" stroke="none" stroke-width="1.5"/>
+<text x="190" y="680" font-size="11" font-weight="normal" fill="#666" text-anchor="middle">Reading one story is enough to move on</text>
+<text x="440" y="40" font-size="18" font-weight="bold" fill="#222" text-anchor="start">2. Story card</text>
+<text x="440" y="60" font-size="12" font-weight="normal" fill="#666" text-anchor="start">Inshorts card, with a map in place of the photo</text>
+<rect x="440" y="78" width="300" height="620" rx="26" fill="#fff" stroke="#222" stroke-width="1.5" />
+<rect x="448" y="86" width="284" height="32" rx="16" fill="#e4e4e4" stroke="#bbb" stroke-width="1.5" />
+<text x="462" y="106" font-size="11" font-weight="normal" fill="#777" text-anchor="start">My Feed</text>
+<rect x="520" y="92" width="78" height="20" rx="10" fill="#fff" stroke="#444" stroke-width="1.5" />
+<text x="559" y="106" font-size="11" font-weight="bold" fill="#222" text-anchor="middle">Daily Ritual</text>
+<text x="608" y="106" font-size="11" font-weight="normal" fill="#777" text-anchor="start">Finance</text>
+<text x="662" y="106" font-size="11" font-weight="normal" fill="#777" text-anchor="start">Insights</text>
+<rect x="448" y="122" width="284" height="190" rx="0" fill="#efefef" stroke="#bbb" stroke-width="1.5" />
+<path d="M500 200 Q590 120 676 262" fill="none" stroke="#222" stroke-width="2.5" />
+<circle cx="500" cy="200" r="10" fill="#222" stroke="#444" stroke-width="1.5"/>
+<circle cx="676" cy="262" r="9" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<rect x="550" y="146" width="90" height="20" rx="10" fill="#fff" stroke="#999" stroke-width="1.5" />
+<text x="595" y="160" font-size="11" font-weight="bold" fill="#222" text-anchor="middle">13,960 km</text>
+<rect x="460" y="302" width="70" height="20" rx="6" fill="#fff" stroke="#999" stroke-width="1.5" />
+<text x="495" y="316" font-size="11" font-weight="bold" fill="#222" text-anchor="middle">inshorts</text>
+<rect x="684" y="302" width="36" height="20" rx="6" fill="#fff" stroke="#999" stroke-width="1.5" />
+<text x="702" y="316" font-size="10" font-weight="normal" fill="#222" text-anchor="middle">Save</text>
+<text x="460" y="346" font-size="15" font-weight="bold" fill="#222" text-anchor="start">Headline in two lines at most</text>
+<text x="460" y="365" font-size="15" font-weight="bold" fill="#222" text-anchor="start">and it stays bold</text>
+<rect x="460" y="380" width="256" height="6" rx="2" fill="#c9c9c9"/>
+<rect x="460" y="393" width="250" height="6" rx="2" fill="#c9c9c9"/>
+<rect x="460" y="406" width="258" height="6" rx="2" fill="#c9c9c9"/>
+<rect x="460" y="419" width="240" height="6" rx="2" fill="#c9c9c9"/>
+<rect x="460" y="432" width="252" height="6" rx="2" fill="#c9c9c9"/>
+<rect x="460" y="445" width="180" height="6" rx="2" fill="#c9c9c9"/>
+<text x="460" y="476" font-size="11" font-weight="normal" fill="#666" text-anchor="start">60 words or fewer</text>
+<text x="460" y="508" font-size="14" font-weight="bold" fill="#222" text-anchor="start">How it reaches you</text>
+<path d="M468 526 V606" fill="none" stroke="#999" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="468" cy="530" r="6" fill="#444" stroke="#444" stroke-width="1.5"/>
+<text x="486" y="534" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Something happens there</text>
+<circle cx="468" cy="566" r="6" fill="#444" stroke="#444" stroke-width="1.5"/>
+<text x="486" y="570" font-size="12" font-weight="normal" fill="#222" text-anchor="start">It changes something here</text>
+<circle cx="468" cy="602" r="6" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<text x="486" y="606" font-size="12" font-weight="bold" fill="#222" text-anchor="start">What it means for you</text>
+<rect x="460" y="632" width="260" height="40" rx="6" fill="#555" stroke="none" stroke-width="1.5" />
+<text x="590" y="657" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">Next stop: nearby countries</text>
+<text x="840" y="40" font-size="18" font-weight="bold" fill="#222" text-anchor="start">3. News travel map</text>
+<text x="840" y="60" font-size="12" font-weight="normal" fill="#666" text-anchor="start">The reward after a finished path</text>
+<rect x="840" y="78" width="300" height="620" rx="26" fill="#fff" stroke="#222" stroke-width="1.5" />
+<rect x="848" y="86" width="284" height="32" rx="16" fill="#e4e4e4" stroke="#bbb" stroke-width="1.5" />
+<text x="862" y="106" font-size="11" font-weight="normal" fill="#777" text-anchor="start">My Feed</text>
+<rect x="920" y="92" width="78" height="20" rx="10" fill="#fff" stroke="#444" stroke-width="1.5" />
+<text x="959" y="106" font-size="11" font-weight="bold" fill="#222" text-anchor="middle">Daily Ritual</text>
+<text x="1008" y="106" font-size="11" font-weight="normal" fill="#777" text-anchor="start">Finance</text>
+<text x="1062" y="106" font-size="11" font-weight="normal" fill="#777" text-anchor="start">Insights</text>
+<text x="990" y="150" font-size="22" font-weight="bold" fill="#222" text-anchor="middle">5-day streak</text>
+<circle cx="910" cy="178" r="13" fill="#555" stroke="none" stroke-width="1.5"/>
+<text x="910" y="182" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">M</text>
+<circle cx="950" cy="178" r="13" fill="#555" stroke="none" stroke-width="1.5"/>
+<text x="950" y="182" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">T</text>
+<circle cx="990" cy="178" r="13" fill="#555" stroke="none" stroke-width="1.5"/>
+<text x="990" y="182" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">W</text>
+<circle cx="1030" cy="178" r="13" fill="#555" stroke="none" stroke-width="1.5"/>
+<text x="1030" y="182" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">T</text>
+<circle cx="1070" cy="178" r="13" fill="#555" stroke="none" stroke-width="1.5"/>
+<text x="1070" y="182" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">F</text>
+<rect x="848" y="206" width="284" height="236" rx="0" fill="#efefef" stroke="#bbb" stroke-width="1.5" />
+<rect x="870" y="240" width="66" height="54" rx="14" fill="#aaa"/>
+<rect x="914" y="310" width="34" height="70" rx="14" fill="#d8d8d8"/>
+<rect x="972" y="236" width="44" height="34" rx="14" fill="#d8d8d8"/>
+<rect x="978" y="284" width="46" height="76" rx="14" fill="#d8d8d8"/>
+<rect x="1028" y="240" width="84" height="60" rx="14" fill="#aaa"/>
+<rect x="1072" y="350" width="40" height="26" rx="14" fill="#d8d8d8"/>
+<circle cx="1052" cy="280" r="15" fill="#444" stroke="#fff" stroke-width="1.5"/>
+<circle cx="1086" cy="262" r="9" fill="#444" stroke="#fff" stroke-width="1.5"/>
+<circle cx="988" cy="252" r="8" fill="#444" stroke="#fff" stroke-width="1.5"/>
+<circle cx="890" cy="262" r="10" fill="#444" stroke="#fff" stroke-width="1.5"/>
+<circle cx="1066" cy="306" r="7" fill="#444" stroke="#fff" stroke-width="1.5"/>
+<rect x="860" y="410" width="82" height="24" rx="12" fill="#555" stroke="#999" stroke-width="1.5" />
+<text x="901" y="426" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">World</text>
+<rect x="948" y="410" width="82" height="24" rx="12" fill="#fff" stroke="#999" stroke-width="1.5" />
+<text x="989" y="426" font-size="11" font-weight="bold" fill="#222" text-anchor="middle">India</text>
+<rect x="1036" y="410" width="82" height="24" rx="12" fill="#fff" stroke="#999" stroke-width="1.5" />
+<text x="1077" y="426" font-size="11" font-weight="bold" fill="#222" text-anchor="middle">Bengaluru</text>
+<text x="898" y="476" font-size="20" font-weight="bold" fill="#222" text-anchor="middle">33</text>
+<text x="898" y="493" font-size="11" font-weight="normal" fill="#666" text-anchor="middle">stories</text>
+<text x="990" y="476" font-size="20" font-weight="bold" fill="#222" text-anchor="middle">25</text>
+<text x="990" y="493" font-size="11" font-weight="normal" fill="#666" text-anchor="middle">places</text>
+<text x="1082" y="476" font-size="20" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<text x="1082" y="493" font-size="11" font-weight="normal" fill="#666" text-anchor="middle">days</text>
+<text x="860" y="526" font-size="14" font-weight="bold" fill="#222" text-anchor="start">Most visited</text>
+<text x="860" y="552" font-size="12" font-weight="normal" fill="#222" text-anchor="start">New Delhi</text>
+<rect x="940" y="543" width="170" height="10" rx="3" fill="#999" stroke="none" stroke-width="1.5" />
+<text x="860" y="578" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Seoul</text>
+<rect x="940" y="569" width="130" height="10" rx="3" fill="#999" stroke="none" stroke-width="1.5" />
+<text x="860" y="604" font-size="12" font-weight="normal" fill="#222" text-anchor="start">Kolar</text>
+<rect x="940" y="595" width="90" height="10" rx="3" fill="#999" stroke="none" stroke-width="1.5" />
+<rect x="860" y="632" width="260" height="40" rx="6" fill="#fff" stroke="#444" stroke-width="1.5" />
+<text x="990" y="657" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">Explore news near home</text>
+<circle cx="340" cy="137" r="11" fill="#222"/>
+<text x="340" y="141" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<circle cx="340" cy="240" r="11" fill="#222"/>
+<text x="340" y="244" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<circle cx="340" cy="500" r="11" fill="#222"/>
+<text x="340" y="504" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<circle cx="740" cy="170" r="11" fill="#222"/>
+<text x="740" y="174" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<circle cx="740" cy="430" r="11" fill="#222"/>
+<text x="740" y="434" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">5</text>
+<circle cx="740" cy="550" r="11" fill="#222"/>
+<text x="740" y="554" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">6</text>
+<circle cx="1140" cy="178" r="11" fill="#222"/>
+<text x="1140" y="182" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">7</text>
+<circle cx="1140" cy="270" r="11" fill="#222"/>
+<text x="1140" y="274" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">8</text>
+<circle cx="1140" cy="652" r="11" fill="#222"/>
+<text x="1140" y="656" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">9</text>
+<text x="40" y="736" font-size="13" font-weight="normal" fill="#222" text-anchor="start">1  Five bars show the path so far</text>
+<text x="40" y="760" font-size="13" font-weight="normal" fill="#222" text-anchor="start">2  Line runs from the story to home</text>
+<text x="40" y="784" font-size="13" font-weight="normal" fill="#222" text-anchor="start">3  Swipe through 2 or 3 stories</text>
+<text x="440" y="736" font-size="13" font-weight="normal" fill="#222" text-anchor="start">4  The map moves to each story</text>
+<text x="440" y="760" font-size="13" font-weight="normal" fill="#222" text-anchor="start">5  Same length as an Inshorts story</text>
+<text x="440" y="784" font-size="13" font-weight="normal" fill="#222" text-anchor="start">6  Three short steps, ending with the reader</text>
+<text x="840" y="736" font-size="13" font-weight="normal" fill="#222" text-anchor="start">7  Weekdays only, so weekends are free</text>
+<text x="840" y="760" font-size="13" font-weight="normal" fill="#222" text-anchor="start">8  Countries fill in, dots grow with visits</text>
+<text x="840" y="784" font-size="13" font-weight="normal" fill="#222" text-anchor="start">9  Opens the local news directory</text>
+<text x="40" y="860" font-size="12" font-weight="normal" fill="#666" text-anchor="start">Wireframe for Map in App: Inshorts. Student concept, not made by Inshorts.</text>
+</svg>
