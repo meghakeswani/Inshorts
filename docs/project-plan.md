@@ -114,12 +114,14 @@ Inshorts has a streak feature called Daily Ritual. It rewards opening the app, b
 | First draft (old idea) | `archive/draft-1-local-map` |
 
 ## Issue comments
-| # | Comment | Attach |
+Images load from the repo's main branch, so don't move or rename `docs/references`, `docs/screens` or `docs/wireframes` after posting.
+
+| # | Comment | Add by hand |
 |---|---|---|
 | 1 | Change of direction | Notebook pages 2 and 3 |
-| 2 | References | Strips from `docs/references` |
-| 3 | Features, flow and wireframe | `wireframe-v1.png` |
-| 4 | Dataset | `news-path-dataset.xlsx` |
-| 5 | Prototype version 2 | `docs/screens/v2/prototype-strip.jpg` |
-| 6 | Three directions | `direction-a.jpg`, `direction-b.jpg`, `direction-c.jpg` |
+| 2 | References | Nothing |
+| 3 | Features, flow and wireframe | Nothing |
+| 4 | Dataset | Nothing |
+| 5 | Prototype, versions 1 and 2 | Nothing |
+| 6 | Three directions | Prototype link |
 | 7, 8 | Feedback, final version | Templates to fill in later |

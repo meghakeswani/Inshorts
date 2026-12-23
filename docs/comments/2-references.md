@@ -1,9 +1,11 @@
-## Update 2: References
+## Update 2: References for the new direction
+
+This adds to the list in my issue. I looked for two things: how a streak keeps people going, and how a map makes news feel relevant.
 
 | Product | What I take from it |
 |---|---|
 | Inshorts Daily Ritual | The streak to redesign. Progress is only a number today |
-| Duolingo | Small steps and a clear finish, without the guilt |
+| Duolingo | Small steps and a clear finish |
 | Public | Ask for the user's location first |
 | NewsMap | Keep the story card visible with the map |
 | Citizen | Link news to places that matter to the user |
@@ -11,9 +13,39 @@
 | NewsStand | A warning: too many stories make a map hard to read |
 | NammaKasa | Counts show where activity is highest |
 
-**Gap:** none of these shows how a distant story reaches one person's daily life.
+**Gap:** I did not find one that shows how a distant story affects one person's daily life.
 
-[Add images: the strip images, newsstand-1.jpg, nammakasa-1.jpg]
+![Inshorts screens](https://raw.githubusercontent.com/meghakeswani/Inshorts/main/docs/references/inshorts-strip.jpg)
+
+![Duolingo screens](https://raw.githubusercontent.com/meghakeswani/Inshorts/main/docs/references/duolingo-strip.jpg)
+
+<details><summary>Screens from the other references</summary>
+
+**Public**
+
+![Public screens](https://raw.githubusercontent.com/meghakeswani/Inshorts/main/docs/references/public-strip.jpg)
+
+**NewsMap**
+
+![NewsMap screens](https://raw.githubusercontent.com/meghakeswani/Inshorts/main/docs/references/newsmap-strip.jpg)
+
+**Citizen**
+
+![Citizen screens](https://raw.githubusercontent.com/meghakeswani/Inshorts/main/docs/references/citizen-strip.jpg)
+
+**Liveuamap**
+
+![Liveuamap screens](https://raw.githubusercontent.com/meghakeswani/Inshorts/main/docs/references/liveuamap-strip.jpg)
+
+**NewsStand**
+
+![NewsStand screens](https://raw.githubusercontent.com/meghakeswani/Inshorts/main/docs/references/newsstand-1.jpg)
+
+**NammaKasa**
+
+![NammaKasa screens](https://raw.githubusercontent.com/meghakeswani/Inshorts/main/docs/references/nammakasa-1.jpg)
+
+</details>
 
 **Mood board:** https://pin.it/351bUODtB
 
