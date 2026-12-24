@@ -1,20 +1,20 @@
-/* Direction A: Globe trail. All five stops sit on the globe. */
-const node = i => `<button class="node ${stopDone(i) ? "did" : i === nextStop() ? "now" : ""}" data-act="open" data-i="${i}" aria-label="Stop ${i + 1}, ${STOPS[i].name}, ${lead(i).place}${stopDone(i) ? ", done" : ""}"><b>${stopDone(i) ? CHECK : i + 1}</b><span>${SHORT[i]}<small>${lead(i).place}</small></span></button>`;
-
-screens.home = () => {
-  const n = nextStop(), started = state.read.length > 0;
-  show("home", `
-    <section class="globe">
-      <div class="top"><h1 class="poster" data-focus tabindex="-1">${n < 0 ? "You made it home" : `${num(distance(lead(0)))} km to home`}</h1><p>${n < 0 ? "Tap any stop to read more" : "Five stops, from the farthest to the closest"}</p><span class="streak">${streak().n}-day streak</span></div>
-      <svg class="wedge" aria-hidden="true"><path/></svg>
-      <div class="inset"><p>Zoomed in: India</p><div class="trail"><svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path d="M17 5L50 15L83 5"/></svg>${[2, 3, 4].map(node).join("")}</div></div>
-      <div class="foot">${n < 0 ? button("done", "See today's streak") : button("go", started ? `Continue to ${SHORT[n]}` : "Start the path")}${CREDIT}</div>
-    </section>`);
-  const top = ui.querySelector(".top").offsetHeight, inset = ui.querySelector(".inset");
-  // Lines from home on the globe to the zoomed-in panel, like an inset on a printed map.
-  const wedge = p => { const x = inset.offsetLeft, y = inset.offsetTop, w = inset.offsetWidth; ui.querySelector(".wedge path")?.setAttribute("d", `M${x + 8} ${y}L${p.x} ${p.y}L${x + w - 8} ${y}`); };
-  M.overview([0, 1].map(i => ({ at: placeOf(lead(i)), html: node(i), i })), [0, 1, 2, 3, 4].map(i => placeOf(lead(i))), HOME, { top: top - 6, bottom: app.querySelector("#ui").clientHeight - inset.offsetTop + 4 }, wedge);
+/* Direction A: Globe trail. The path screen leads to one screen per stop. */
+const startButton = () => {
+  const n = nextStop(), i = leg >= 0 ? leg : n;
+  return i < 0 ? button("done", "See today's streak") : `<button class="blue" data-act="open" data-i="${i}">${leg >= 0 ? `Open stop ${i + 1}, ${SHORT[i]}` : state.read.length ? `Continue to stop ${i + 1}, ${SHORT[i]}` : "Start the path"}</button>`;
 };
+screens.home = () => {
+  const n = nextStop();
+  leg = -1;
+  show("home", `
+    <section class="globe start">
+      <div class="top"><h1 class="poster" data-focus tabindex="-1">${n < 0 ? "You made it home" : `${num(distance(lead(0)))} km to home`}</h1><p>${n < 0 ? "Tap any stop to read more" : `From ${lead(0).place} to your door in five stops`}</p><span class="streak">${streak().n}-day streak</span></div>
+      <p class="legname" aria-live="polite">${legText()}</p>${trail()}
+      <div class="foot"><div id="go">${startButton()}</div>${CREDIT}</div>
+    </section>`);
+  drawPath();
+};
+actions.leg = b => { showLeg(+b.dataset.i); document.getElementById("go").innerHTML = startButton(); };
 
 screens.stop = () => {
   const list = storiesAt(state.stop), i = state.stop;
@@ -38,7 +38,6 @@ screens.stop = () => {
 };
 Object.assign(actions, {
   open(b) { state.stop = +b.dataset.i; state.pick = null; go("stop"); },
-  go() { state.stop = nextStop(); state.pick = null; go("stop"); },
   stop() { go("stop"); },
   read(b) { openStory(byId(b.dataset.id), "stop"); },
   onward() { if (state.stop < STOPS.length - 1) { state.stop++; state.pick = null; go("stop"); } else go(pathDone() ? "done" : "home"); }

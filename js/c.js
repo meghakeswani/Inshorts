@@ -7,13 +7,14 @@ const slide = i => {
     <div class="strip"><button data-act="swap" data-i="${i}"><b>More from ${SHORT[i]}, ${sub[i] % list.length + 1} of ${list.length}</b><span>${next.title}</span></button><button class="down" data-act="next" aria-label="${i < 4 ? `Next stop, ${SHORT[i + 1]}` : "Finish the path"}">${line_("M12 5v14M6 13l6 6 6-6")}</button></div></article>`;
 };
 screens.home = () => {
+  leg = -1;
   app.dataset.cover = true;
   show("home", `
     <section class="swipe">
       <ol class="rail" aria-hidden="true">${SHORT.map(t => `<li><span>${t}</span></li>`).join("")}<li class="end">${maki("home")}</li></ol>
       <div class="feed" id="feed" tabindex="0" aria-label="Today's path">
-        <div class="slide cover"><div class="top"><h1 class="poster" data-focus tabindex="-1">${pathDone() ? "Read it again" : `${num(distance(lead(0)))} km to home`}</h1><p>Every swipe brings the news closer to you</p><span class="streak">${streak().n}-day streak</span></div>
-          <div class="foot">${button("next", `${line_("M12 19V5M6 11l6-6 6 6")}Swipe up to start`, "hintbtn")}${CREDIT}</div></div>
+        <div class="slide cover start"><div class="top"><h1 class="poster" data-focus tabindex="-1">${pathDone() ? "Read it again" : `${num(distance(lead(0)))} km to home`}</h1><p>Every swipe brings you one stop closer</p><span class="streak">${streak().n}-day streak</span></div>
+          <p class="legname" aria-live="polite">${legText()}</p>${trail()}<div class="foot">${button("next", `${line_("M12 19V5M6 11l6-6 6 6")}Swipe up to start`, "hintbtn")}${CREDIT}</div></div>
         ${STOPS.map((_, i) => `<div class="slide" data-s="${i}">${slide(i)}</div>`).join("")}
       </div>
     </section>`);
@@ -24,7 +25,7 @@ screens.home = () => {
     if (k === now && !force) return;
     now = k; app.dataset.cover = k < 0;
     dots.forEach((d, i) => { d.classList.toggle("now", i === k); d.classList.toggle("did", i < k); });
-    if (k < 0) return M.overview([0, 1].map(i => ({ at: placeOf(lead(i)), html: `<span class="name">${lead(i).place}</span>` })), STOPS.map((_, i) => placeOf(lead(i))), HOME, { top: 110, bottom: 130 });
+    if (k < 0) { ui.querySelector(".trail").outerHTML = trail(); return drawPath(); }
     const list = storiesAt(k), s = list[sub[k] % list.length];
     clearTimeout(t); t = setTimeout(() => { if (feed.isConnected && now === k) markRead(s); }, 800);
     M.place(s, HOME, { top: 44, bottom: feed.querySelector(`[data-s="${k}"] .card`).offsetHeight + 24 });

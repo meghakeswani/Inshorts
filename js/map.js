@@ -108,7 +108,7 @@ const M = {
     this.map.touchZoomRotate.disableRotation();
     this.map.once("style.load", () => { this.ready = true; this.queue.forEach(f => f()); this.queue = []; });
     this.map.on("moveend", () => this.spread());
-    this.map.on("render", () => this.follow && this.follow(this.map.project(HOME)));
+    this.map.on("move", () => this.group());
     addEventListener("resize", () => this.last && this.last());
   },
 
@@ -116,7 +116,7 @@ const M = {
 
   clear() {
     cancelAnimationFrame(this.anim);
-    this.follow = null;
+    this.pathPins = null;
     this.map.resize();
     ["arc", "shape", "visits"].forEach(s => this.map.getSource(s).setData(EMPTY));
     this.markers.forEach(m => m.remove()); this.markers = [];
@@ -129,7 +129,7 @@ const M = {
     const el = document.createElement(click ? "button" : "div");
     el.className = `pin ${cls}`; el.innerHTML = html;
     if (click) el.addEventListener("click", e => { e.stopPropagation(); click(); });
-    this.markers.push(new maplibregl.Marker({ element: el, opacityWhenCovered: cls === "stop" ? "1" : "0.2" }).setLngLat(at).addTo(this.map));
+    this.markers.push(new maplibregl.Marker({ element: el, opacityWhenCovered: "0.2" }).setLngLat(at).addTo(this.map));
     if (label) el.setAttribute("aria-label", label);
     return el;
   },
@@ -209,20 +209,40 @@ const M = {
     this.anim = requestAnimationFrame(step);
   },
 
-  // The whole path on the globe. This is the only view that draws a line.
-  overview(pins, points, home, padding, follow) {
+  // The five-stop path. leg -1 is the whole route, 0 to 4 is the part from that stop to the next one.
+  path(stops, home, leg, padding) {
     this.run(() => {
-      this.clear(); this.projection("globe");
-      const all = [...points, home];
-      const coords = all.slice(1).flatMap((p, i) => { const g = greatCircle(all[i], p, 40); return i ? g.slice(1) : g; });
-      for (let i = 1; i < coords.length; i++) { while (coords[i][0] - coords[i - 1][0] > 180) coords[i][0] -= 360; while (coords[i][0] - coords[i - 1][0] < -180) coords[i][0] += 360; }
-      pins.forEach(p => this.pin(p.at, "stop", p.html));
-      this.pin(home, "home", maki("home"));
-      this.drawArc(coords);
-      this.follow = follow;
-      // Look from nearer home, so India and its neighbours stay readable.
-      const g = greatCircle(points[0], home), far = km(points[0], home) > 10000, c = g[Math.round((g.length - 1) * (far ? 0.6 : 0.5))];
-      this.move(c, this.globeZoom(this.room(padding) * 0.9, c[1]), padding);
+      const all = [...stops.map(s => s.at), home], key = JSON.stringify(stops), fresh = !this.pathPins || this.pathKey !== key;   // redraw when the stops or progress change
+      this.projection("globe");
+      if (fresh) {
+        this.clear();
+        this.pathKey = key;
+        const coords = all.slice(1).flatMap((p, i) => { const g = greatCircle(all[i], p, 40); return i ? g.slice(1) : g; });
+        for (let i = 1; i < coords.length; i++) { while (coords[i][0] - coords[i - 1][0] > 180) coords[i][0] -= 360; while (coords[i][0] - coords[i - 1][0] < -180) coords[i][0] += 360; }
+        this.pin(home, "home", maki("home"));
+        this.pathPins = stops.map((s, i) => { this.pin(s.at, "num" + (s.did ? " did" : s.now ? " now" : ""), i + 1); return this.markers.at(-1); });
+        this.drawArc(coords);
+      }
+      this.group();
+      if (leg >= 0) return this.fit([{ at: all[leg] }, { at: all[leg + 1] }], padding, 0.6);
+      const g = greatCircle(all[0], home), c = g[Math.round((g.length - 1) * (km(all[0], home) > 10000 ? 0.6 : 0.5))];
+      this.move(c, this.globeZoom(this.room(padding) * 0.95, c[1]), padding);
+    });
+  },
+  // Stops too close to tell apart share one pin, such as "3–5". They separate as the map zooms in.
+  group() {
+    if (!this.pathPins) return;
+    const h = this.map.project(HOME), sets = [];
+    this.pathPins.forEach((p, i) => {
+      const q = this.map.project(p.getLngLat()), s = sets.at(-1);
+      if (s && Math.hypot(q.x - s.x, q.y - s.y) < 30) s.to = i; else sets.push({ x: q.x, y: q.y, from: i, to: i });
+    });
+    this.pathPins.forEach((p, i) => {
+      const s = sets.find(s => s.from <= i && s.to >= i), el = p.getElement(), text = s.from === s.to ? i + 1 : `${s.from + 1}–${s.to + 1}`;
+      el.hidden = i !== s.from;
+      if (el.textContent !== String(text)) el.textContent = text;
+      const near = Math.hypot(s.x - h.x, s.y - h.y) < 30;
+      p.setOffset(near ? [s.x > h.x + 4 ? 32 : -32, 0] : [0, 0]);
     });
   },
 

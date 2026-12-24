@@ -75,9 +75,11 @@ Inshorts has a streak feature called Daily Ritual. It rewards opening the app, b
 
 | Direction | How it works | Strength | Risk |
 |---|---|---|---|
-| **A. Globe trail** | All five stops sit on the globe. Stops 3 to 5 are too close to see, so they are in a zoomed-in panel. Tap a stop to see its stories | The journey is clearest, and it does the most with the map | Most taps |
+| **A. Globe trail** | The whole route is on a globe, with one trail of five equal stops below. Tap a stop to zoom the map to that part of the route, then open it | The journey is clearest, and it does the most with the map | Most taps |
 | **B. News timeline** | Stops are headings and stories are entries, as in Inshorts Timelines. The map follows as you scroll | Easiest to scan, closest to Inshorts | The map is small |
 | **C. Swipe home** | One full story card per stop. Each swipe brings the map closer to home | Fastest, feels like the Inshorts feed | Other stories at a stop are easy to miss |
+
+**Start screen reworked (A and C).** Stops 3 to 5 used to sit in a "Zoomed in: India" box. It split the path in two and gave those stops more weight than 1 and 2. Now one trail holds all five stops and home at the same size, and the map moves to the part you tap. On the full globe, stops too close to separate share one pin, such as "3–5". A stretched, fish-eye globe was also tried and dropped, because India was hard to recognise. The earlier screens are in `archive/draft-4-three-directions`.
 
 **Version 2** (`archive/draft-3-news-path-v2`). Problems: only two stops showed on the globe, no country names, a line that looked the same for stops and stories, thick strokes unlike Inshorts, and "How it reaches you" as a separate three-step screen that felt forced.
 
@@ -107,11 +109,12 @@ Inshorts has a streak feature called Daily Ritual. It rewards opening the app, b
 | Dataset to edit | `data/news-path-dataset.xlsx` |
 | Dataset the app reads | `data/data.js` (must be updated after Excel edits) |
 | Wireframe | `docs/wireframes` |
-| Screenshots | `docs/screens/v2`, `docs/screens/v3` |
+| Screenshots | `docs/screens/v2`, `docs/screens/v3`, `docs/screens/v4` (newest) |
 | Reference images | `docs/references` |
 | Issue comments | `docs/comments` |
 | Version 1 | `archive/draft-2-news-path-v1` |
 | Version 2 | `archive/draft-3-news-path-v2` |
+| First three directions | `archive/draft-4-three-directions` |
 | First draft (old idea) | `archive/draft-1-local-map` |
 
 ## Issue comments

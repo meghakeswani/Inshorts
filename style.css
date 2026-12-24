@@ -144,24 +144,28 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
 .globe .top { position: relative; padding: 16px 16px 12px; font-size: 14px; color: #ccd6f3; background: linear-gradient(rgb(8 18 48 / .9) 60%, transparent); }
 .poster { font: 900 24px/1.15 Outfit, Roboto, sans-serif; letter-spacing: .03em; text-transform: uppercase; color: #14e0e6; max-width: 240px; }
 .head { display: flex; align-items: center; gap: 12px; }
-.inset { position: relative; margin: auto 12px 0; padding: 8px 8px 12px; border: 1px solid rgb(255 255 255 / .35); border-radius: 8px; background: rgb(18 34 82 / .92); }
-.inset > p { font-size: 11px; color: #b9c7ee; margin-left: 4px; }
-.trail { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 4px; }
-.trail svg:first-child { position: absolute; left: 0; top: 14px; width: 100%; height: 24px; }
-.trail > svg path { fill: none; stroke: #fff; stroke-width: 1.5; stroke-dasharray: 4 4; vector-effect: non-scaling-stroke; }
-.trail .node { flex-direction: column; gap: 4px; text-align: center; }
-.trail .node:nth-of-type(2) { padding-top: 14px; }
-.wedge { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-.wedge path { fill: rgb(255 255 255 / .07); stroke: rgb(255 255 255 / .35); stroke-width: 1; }
 .globe .foot { padding: 12px 12px 8px; display: grid; gap: 8px; }
 .globe .credit, .swipe .credit { color: #b9c7ee; }
-.node { display: flex; align-items: center; gap: 6px; color: #fff; }
-.node b { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #fff; color: var(--tag); font-size: 14px; flex: none; }
-.node .line { width: 16px; height: 16px; stroke-width: 3; }
-.node.now b { background: var(--tag); color: #fff; box-shadow: 0 0 0 1.5px #fff; }
-.node.did b { background: var(--green); color: #fff; }
-.node span, .name { font-size: 12px; font-weight: 700; line-height: 1.25; text-shadow: 0 0 3px #081230, 0 0 3px #081230; }
-.node small { display: block; font-size: 11px; font-weight: 400; }
+/* Path screen: one trail, all five stops the same size */
+.legname { position: relative; z-index: 1; margin: auto auto 12px; padding: 4px 10px; border-radius: 6px; background: rgb(0 0 0 / .55); color: #fff; font-size: 12px; font-weight: 500; }
+.trail { position: relative; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); padding: 12px 4px 4px; background: #081230; pointer-events: auto; }
+.trail::before { content: ""; position: absolute; inset: -24px 0 auto; height: 24px; background: linear-gradient(transparent, #081230); pointer-events: none; }
+.trail > svg { position: absolute; left: 4px; top: 12px; width: calc(100% - 8px); height: 52px; }
+.trail > svg path { fill: none; stroke: #fff; stroke-width: 1.5; stroke-dasharray: 4 4; vector-effect: non-scaling-stroke; }
+.trail > svg .did { stroke: #5fd673; stroke-dasharray: none; }
+#ui .trail button { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; color: #fff; padding-top: 2px; }
+#ui .trail button:nth-of-type(even) { padding-top: 22px; }
+.trail b, .pin.num { display: grid; place-items: center; min-width: 28px; height: 28px; border-radius: 14px; background: #fff; color: var(--tag); font-size: 14px; font-weight: 700; }
+.trail b { margin-bottom: 4px; }
+.trail b .line { width: 16px; height: 16px; stroke-width: 3; }
+.trail b .maki { color: #111; }
+.trail .now b, .pin.num.now { background: var(--tag); color: #fff; box-shadow: 0 0 0 1.5px #fff; }
+.trail .did b, .pin.num.did { background: var(--green); color: #fff; }
+.trail [aria-pressed="true"] b { box-shadow: 0 0 0 2px #081230, 0 0 0 4px #14e0e6; }
+.trail strong { font-size: 12px; line-height: 1.25; }
+.trail small { font-size: 10.5px; line-height: 1.2; color: #ccd6f3; }
+.pin.num { padding: 0 6px; white-space: nowrap; z-index: 3; box-shadow: 0 1px 3px rgb(0 0 0 / .4); }
+.globe.start .foot, .cover.start .foot { margin-top: 0; background: #081230; }
 .cards { display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 16px; margin: 0 -12px; }
 .cards article { flex: 0 0 calc(100% - 24px); scroll-snap-align: center; display: flex; flex-direction: column; gap: 6px; padding: 12px; background: #fff; color: var(--ink); border-radius: 8px; }
 .cards h2 { font-size: 16px; }
@@ -207,7 +211,7 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
 .feed { position: absolute; inset: 0; overflow-y: auto; scroll-snap-type: y mandatory; }
 .slide { position: relative; height: 100%; scroll-snap-align: start; scroll-snap-stop: always; }
 .slide .place { left: 12px; right: 76px; }
-.cover { color: #ccd6f3; font-size: 14px; display: flex; flex-direction: column; justify-content: space-between; }
+.cover { color: #ccd6f3; font-size: 14px; display: flex; flex-direction: column; }
 .cover .top { position: relative; padding: 16px; }
 .cover .foot { padding: 12px 12px 8px; display: grid; gap: 8px; }
 .hintbtn { display: flex; justify-content: center; align-items: center; gap: 8px; min-height: 44px; color: #fff; font-weight: 500; }
@@ -246,10 +250,6 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
 .pin { color: #fff; }
 .pin.home { width: 22px; height: 22px; border-radius: 50%; background: #fff; color: #111; display: grid; place-items: center; box-shadow: 0 1px 3px rgb(0 0 0 / .4); z-index: 2; }
 .pin.home .maki { width: 13px; height: 13px; }
-.pin.stop { width: 28px; height: 28px; z-index: 3; }
-.pin.stop .node { white-space: nowrap; }
-.pin.stop .name { position: absolute; left: 20px; top: 6px; white-space: nowrap; }
-.pin.stop:has(> .name)::before { content: ""; position: absolute; inset: 9px; border-radius: 50%; background: var(--tag); box-shadow: 0 0 0 1.5px #fff; }
 .pin.story { width: 28px; height: 28px; z-index: 1; }
 .pin.story i { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: #fff; color: #333; box-shadow: 0 1px 3px rgb(0 0 0 / .4); }
 .pin.story.on { z-index: 4; }
