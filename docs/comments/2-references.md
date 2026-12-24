@@ -51,8 +51,8 @@ This adds to the list in my issue. I looked for two things: how a streak keeps p
 
 ![Left: a globe with labels and two places joined by a dotted line. Right: a map with five numbered stops and a list below](https://raw.githubusercontent.com/meghakeswani/Inshorts/main/docs/references/moodboard-strip.jpg)
 
-- **Left, globe:** topics sit on the globe, and a dotted line joins two places. This led to showing the news path on a globe.
-- **Right, numbered stops:** five stops joined on a map, with a list below. This led to the five stops of the daily path.
+- **Left, globe:** topics sit on the globe, and a dotted line joins two places. My prototype shows the news path on a globe in a similar way.
+- **Right, numbered stops:** five stops joined on a map, with a list below. My daily path also has five stops in order.
 
 **Full mood board:** https://pin.it/351bUODtB
 
