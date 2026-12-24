@@ -24,7 +24,7 @@ Instead of fixing version 2 in one way, I tried three. All use the same stories 
 - Numbers mark stops only. Stories have icons, and no line joins them
 - Countries and oceans are named on the globe
 
-**Try them:** [add link once GitHub Pages is on]
+**Try them:** https://meghakeswani.github.io/Inshorts/
 **Code:** https://github.com/meghakeswani/Inshorts
 
 **Feedback wanted:** which one would you open again tomorrow, and why?

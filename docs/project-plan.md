@@ -8,6 +8,7 @@ Last updated: 24 December 2026
 - **Course:** Map in App, a cartography assignment at NID Bengaluru
 - **Issue:** https://github.com/mapschool/course/issues/116
 - **Code:** https://github.com/meghakeswani/Inshorts
+- **Live prototype:** https://meghakeswani.github.io/Inshorts/
 - **Idea in one line:** turn the Inshorts streak into a daily news path that travels from across the world to your door, and says in one line how each story affects you.
 
 ## Problem
@@ -90,7 +91,7 @@ Inshorts has a streak feature called Daily Ritual. It rewards opening the app, b
 - [ ] Confirm in the app that Daily Ritual is the streak to redesign
 - [ ] Test with 3 to 5 people
 - [ ] Refine the design from feedback
-- [ ] Publish on GitHub Pages
+- [x] Published on GitHub Pages
 - [ ] Final interactions and animation
 
 ## Open questions
@@ -123,5 +124,5 @@ Images load from the repo's main branch, so don't move or rename `docs/reference
 | 3 | Features, flow and wireframe | Nothing |
 | 4 | Dataset | Nothing |
 | 5 | Prototype, versions 1 and 2 | Nothing |
-| 6 | Three directions | Prototype link |
+| 6 | Three directions | Nothing |
 | 7, 8 | Feedback, final version | Templates to fill in later |
